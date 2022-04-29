@@ -3,7 +3,7 @@ Welcome to the ML_AccountingFraud wiki!
 # Abstract
 In this paper, we examine the effectiveness of using machine learning (ML) techniques to develop fraud prediction models. We identify methodological issues in the recent papers which use ML methods to predict accounting irregularities; notably, we investigate the role of multicollinearity in the variables used as predictors by prior research. We then examine eight ML techniques to predict fraud. We find that a set of ML methods that are new to the accounting literature substantially outperform the effectiveness of the model used by prior studies. The results show that an adaptive boosting approach combined with logistic regression has the highest sensitivity and can detect AAERs up to 4 years earlier than SEC does.
 
-N.B: A preprint will be released in early February. If you are interested to have a preview, please email me.
+N.B: A preprint will be released in early May. If you are interested to have a preview, please email me.
 
 # What?
 This project aims to create an early warning system by using financial ratios from annual statements for detecting misstatements leading to an [SEC AAER](https://www.sec.gov/divisions/enforce/friactions.htm). 
