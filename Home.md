@@ -1,7 +1,6 @@
 Welcome to the ML_AccountingFraud wiki!
 
 # Abstract
-![image](https://user-images.githubusercontent.com/85748589/167639092-38f55467-98f2-42f9-a90d-bed90d976b4d.png)
 This paper introduces a new fraud prediction model to the accounting literature using machine learning (ML). We adopt a methodology which combines ensemble learning, one of the most powerful (ML) methods, and logistic regressions which we refer to as LogitBoost. Thus, the methodology brings together ML methods recently introduced in accounting research with the commonly used logistic regressions. We show, using seven alternative measures assessing the ability to detect fraud, that our model outperforms the methods based solely on logistic regressions or other ML methods used by prior literature. Additionally, our model outperforms the others in predicting fraud beyond the current accounting period. Importantly, our method relies on a lower number of predictors than those used in prior ML research, thus minimizing concerns over multicollinearity and potential overfitting associated with machine learning methods.
 
 N.B: A preprint will be released in early May. If you are interested to have a preview, please email me.
