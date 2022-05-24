@@ -1,9 +1,10 @@
 Welcome to the ML_AccountingFraud wiki!
 
 # Abstract
-This paper introduces a new fraud prediction model to the accounting literature using machine learning (ML). We adopt a methodology which combines ensemble learning, one of the most powerful (ML) methods, and logistic regressions which we refer to as LogitBoost. Thus, the methodology brings together ML methods recently introduced in accounting research with the commonly used logistic regressions. We show, using seven alternative measures assessing the ability to detect fraud, that our model outperforms the methods based solely on logistic regressions or other ML methods used by prior literature. Additionally, our model outperforms the others in predicting fraud beyond the current accounting period. Importantly, our method relies on a lower number of predictors than those used in prior ML research, thus minimizing concerns over multicollinearity and potential overfitting associated with machine learning methods.
+This paper introduces a new fraud prediction model to the accounting literature using machine learning (ML). This model, which we refer to as LogitBoost, combines ensemble learning, one of the most powerful ML methods, and logistic regressions. We show, using seven alternative measures assessing the ability to detect fraud, that our model outperforms the methods based solely on logistic regressions or other ML methods used by prior literature. Additionally, our model outperforms the others in predicting fraud beyond the current accounting period. Importantly, our method relies on a lower number of predictors than those used in prior ML research, thus minimizing concerns over multicollinearity and potential overfitting associated with machine learning methods.
 
-N.B: A preprint will be released in early May. If you are interested to have a preview, please email me.
+
+You can find a copy of the manuscript on [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4117764)
 
 # What?
 This project aims to create an early warning system by using financial ratios from annual statements for detecting misstatements leading to an [SEC AAER](https://www.sec.gov/divisions/enforce/friactions.htm). 
